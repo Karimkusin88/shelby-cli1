@@ -1,8 +1,4 @@
-# Aptos config (contains keys)
-.aptos/
-aptos.yaml
-
-# Secrets
+# --- Secrets / Wallets ---
 .env
 .env.*
 *.key
@@ -10,15 +6,26 @@ aptos.yaml
 *.seed
 *.mnemonic
 *.secret
-secrets/
-wallet/
-keys/
 
-# Logs / temp
-*.log
-tmp/
-temp/
+# Aptos local keys
+.aptos/
+**/.aptos/
 
-# OS/editor
+# Node / build junk
+node_modules/
+dist/
+build/
+out/
+coverage/
+.cache/
+
+# OS / editor
 .DS_Store
 .vscode/
+.idea/
+*.log
+
+# Your local notes / dumps (opsional)
+*.txt
+*.bin
+storage/
