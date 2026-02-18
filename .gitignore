@@ -29,3 +29,12 @@ coverage/
 *.txt
 *.bin
 storage/
+
+cat >> .gitignore <<'EOF'
+
+# secrets / local configs
+.shelby/
+**/.shelby/
+**/config.yaml
+**/*key*
+**/*secret*
