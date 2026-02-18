@@ -1,0 +1,25 @@
+# Secrets / keys
+.env
+.env.*
+*.key
+*.pem
+*.seed
+*.mnemonic
+*.secret
+secrets/
+private/
+wallet/
+keys/
+
+# Aptos CLI / config
+.aptos/
+aptos.yaml
+
+# Logs & temp
+*.log
+tmp/
+temp/
+
+# OS / editor
+.DS_Store
+.vscode/
