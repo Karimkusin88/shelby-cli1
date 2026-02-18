@@ -1,4 +1,8 @@
-# Secrets / keys
+# Aptos config (contains keys)
+.aptos/
+aptos.yaml
+
+# Secrets
 .env
 .env.*
 *.key
@@ -7,19 +11,14 @@
 *.mnemonic
 *.secret
 secrets/
-private/
 wallet/
 keys/
 
-# Aptos CLI / config
-.aptos/
-aptos.yaml
-
-# Logs & temp
+# Logs / temp
 *.log
 tmp/
 temp/
 
-# OS / editor
+# OS/editor
 .DS_Store
 .vscode/
